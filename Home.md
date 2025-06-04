@@ -2,16 +2,6 @@
 
 ---
 
-## Gamedesign Dokument mit Hauptsystemen im MVP
-
-[[Ikolium Wars - Game Design Dokument](https://www.notion.so/Ikolium-Wars-Game-Design-Dokument-208bf34ea7fe80eaa66dd94b563cf219?pvs=21)](https://www.notion.so/Ikolium-Wars-Game-Design-Dokument-208bf34ea7fe80eaa66dd94b563cf219?pvs=21)
-
-[**[Ikolium-Konzept – Neue Spielmechanik](https://www.notion.so/Ikolium-Konzept-Neue-Spielmechanik-208bf34ea7fe80298eaadaa5f847ce69?pvs=21)**](https://www.notion.so/Ikolium-Konzept-Neue-Spielmechanik-208bf34ea7fe80298eaadaa5f847ce69?pvs=21)
-
-[[Monetarisierung ohne Pay2Win](https://www.notion.so/Monetarisierung-ohne-Pay2Win-208bf34ea7fe809587d7dd8e62cab047?pvs=21)](https://www.notion.so/Monetarisierung-ohne-Pay2Win-208bf34ea7fe809587d7dd8e62cab047?pvs=21)
-
-![WhatsApp Bild 2025-06-04 um 12.27.18_d903bf48.jpg](attachment:045912a9-6852-4e46-a51d-5ab7206dba23:WhatsApp_Bild_2025-06-04_um_12.27.18_d903bf48.jpg)
-
 ## Key Features
 
 - **Vielfältige Fraktionen:** Wähle aus neun individuell gestalteten Fraktionen mit unterschiedlichen Boni und Spielstilen – von wirtschaftlichen Meistern bis zu kriegerischen Eroberern.
